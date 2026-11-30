@@ -1,5 +1,4 @@
-[
-  {
+[{
     "id": "posters-2026",
     "project": "POSTERS 2026",
     "cover_art": "/img/design/lotus-frame-mock.webp",
@@ -151,6 +150,25 @@
       "/img/design/ghost-guys-tote-bone.webp"
     ]
   },
+
+  {
+    "id": "zines",
+    "project": "Zines",
+    "cover_art": "/img/design/double-cover.webp",
+    "description": "This year I took part in Zinefest, creating two completely different zines to showcase some of my illustration and design work. With only about a month to get everything designed, laid out, printed and bound, it was a fun challenge taking both projects from initial ideas through to finished little books.<p></p>The first zine is a lookbook of some of my favourite posters from the past year. Each one has its own little write-up, sharing some of the thinking, inspiration and ideas behind the artwork. It's a collection of personal projects that brings together my love for bold graphics, illustration and poster design.<p></p>The second zine, Reverse Valley, is a bestiary filled with strange creatures, characters and illustrations. The project lined up perfectly with Inktober, so I decided to turn the daily challenge into a series of journal entries. Every day I created a new illustration and accompanying entry, gradually building them into a collection that became the finished book.<p></p>Both zines were designed, printed and hand-bound by me, from the initial concepts and page layouts through to the finished publications. It was a great opportunity to experiment with editorial design, storytelling and bringing my personal illustrations together in a physical format.",
+    "role": "Designer & Illustrator",
+    "tools": "Illustrator, Photoshop & InDesign",
+    "mockups": [
+      "/img/design/art-cover-spread.webp",
+      "/img/design/venom-mojo.webp",
+      "/img/design/apple-orange.webp",
+      "/img/design/ps1-ps2.webp",
+      "/img/design/rv-cover-spread.webp",
+      "/img/design/trash-spider.webp",
+      "/img/design/vamp-gob.webp",
+      "/img/design/nightman-dayman.webp"
+    ]
+  },
   {
     "id": "bewk-club-design",
     "project": "Bewk Club",
@@ -259,7 +277,7 @@
       "/img/design/wed-modal-ipad.webp"
     ]
   },
-      {
+  {
     "id": "clothing-design",
     "project": "Clothing Design",
     "cover_art": "/img/design/sunflower-thumbnail.webp",
@@ -270,10 +288,18 @@
       "/img/design/honda-tee-mock.webp",
       "/img/design/honda-tee-photo.webp",
       "/img/design/honda-tee-photo-2.webp",
+      "/img/design/gg-garments.webp",
+      "/img/design/gg-hats.webp",
+      "/img/design/gg-hood-tote.webp",
       "/img/design/hats.webp",
+      "/img/design/sunflower-garments.webp",
+      "/img/design/sunflower-hats.webp",
+      "/img/design/sunflower-hoods.webp",
       "/img/design/sunflower-full.webp",
       "/img/design/sunflower-2.webp",
       "/img/design/sunflower-emb.webp",
+      "/img/design/cornetto-tote.webp",
+      "/img/design/cornetto-tote-shaun.webp",
       "/img/design/raccoon-black-close.webp",
       "/img/design/raccoon-black-close-2.webp",
       "/img/design/raccoon-white-close-2.webp",
